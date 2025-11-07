@@ -1,0 +1,308 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AADVIK MISHRA — Natural Language Processing Portfolio</title>
+  <meta name="description" content="Aadvik Mishra - Natural Language Processing Portfolio" />
+  <style>
+    :root{
+      --bg:#071029;
+      --card:#071824;
+      --accent1:#6ee7b7;
+      --accent2:#60a5fa;
+      --muted:#9aa6b2;
+      --glass: rgba(255,255,255,0.03);
+      --maxw:1100px;
+      --radius:12px;
+    }
+    *{box-sizing:border-box}
+    body{
+      margin:0;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+      background: linear-gradient(180deg,var(--bg), #071b2a 70%);
+      color:#e6eef6;
+      -webkit-font-smoothing:antialiased;
+      line-height:1.5;
+    }
+    .wrap{max-width:var(--maxw);margin:28px auto;padding:20px}
+    header.top{
+      display:flex;gap:16px;align-items:center;justify-content:space-between;
+      padding:20px;border-radius:var(--radius);
+      background: linear-gradient(90deg, rgba(96,165,250,0.08), rgba(110,231,183,0.04));
+      box-shadow: 0 10px 40px rgba(2,6,23,0.6)
+    }
+    .brand{display:flex;gap:14px;align-items:center}
+    .logo{
+      width:84px;height:84px;border-radius:12px;
+      background:linear-gradient(135deg,var(--accent2),var(--accent1));
+      display:flex;align-items:center;justify-content:center;font-weight:800;
+      color:#021226;font-size:22px;
+      box-shadow: 0 6px 18px rgba(6,12,28,0.6);
+    }
+    .title h1{margin:0;font-size:20px}
+    .title p{margin:6px 0 0;color:var(--muted);font-size:13px}
+    .meta{text-align:right}
+    .meta .reg{font-weight:700;color:#dbeafe}
+    .meta .course{color:var(--muted);font-size:13px;margin-top:6px}
+    nav{margin-top:18px;background:var(--glass);padding:10px;border-radius:10px;display:flex;gap:10px;flex-wrap:wrap;}
+    nav a{color:var(--accent2);text-decoration:none;padding:8px 12px;border-radius:8px;font-weight:700;font-size:13px}
+    nav a:hover{background:rgba(255,255,255,0.02)}
+    .hero{display:grid;grid-template-columns:1fr 320px;gap:18px;margin-top:18px}
+    .card{background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01)); padding:18px;border-radius:12px;box-shadow: 0 8px 30px rgba(2,6,23,0.6)}
+    .intro h2{margin:0 0 8px;font-size:18px;color:#dbeafe}
+    .intro p{color:var(--muted);line-height:1.6}
+    .sidebar h4{margin:0 0 10px;color:#dbeafe}
+    .badge{display:inline-block;padding:6px 10px;border-radius:999px;background:rgba(255,255,255,0.02);color:var(--accent1);font-weight:700;margin-right:8px;font-size:13px}
+    .grid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:16px}
+    .full{grid-column:1/-1}
+    h3{margin:0 0 8px;color:#cfe9ff}
+    p.small{color:var(--muted);font-size:14px}
+    .units{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+    .unit{background:linear-gradient(180deg, rgba(255,255,255,0.01), rgba(255,255,255,0.00));padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)}
+    .unit .num{font-size:26px;font-weight:800;color:var(--accent2)}
+    .unit h4{margin:6px 0 8px;color:#e6f9ff;font-size:15px}
+    .unit ul{margin:0;padding-left:18px;color:var(--muted);line-height:1.5;font-size:14px}
+    .proj-highlight{
+      display:grid;
+      grid-template-columns: 1fr 380px;
+      gap:18px;
+      align-items:start;
+      background: linear-gradient(90deg, rgba(96,165,250,0.06), rgba(110,231,183,0.03));
+      padding:20px;border-radius:14px;border:1px solid rgba(255,255,255,0.04);
+    }
+    .proj-left h2{margin:0 0 8px;color:#021226}
+    .proj-left p{color:#021226;opacity:0.95}
+    .proj-meta{color:#021226;margin-top:12px;font-size:14px;line-height:1.5}
+    .proj-cta{margin-top:18px}
+    .btn{
+      display:inline-block;padding:10px 14px;border-radius:10px;font-weight:800;text-decoration:none;
+      background:linear-gradient(90deg,var(--accent2),var(--accent1));color:#021226;
+      box-shadow: 0 8px 18px rgba(6,12,28,0.45);
+    }
+    .proj-right{
+      background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+      padding:14px;border-radius:10px;border:1px solid rgba(255,255,255,0.03)
+    }
+    .meta-row{display:flex;gap:10px;flex-wrap:wrap;margin-top:8px}
+    .meta-pill{background:rgba(2,6,23,0.6);padding:8px 10px;border-radius:8px;font-weight:700;color:var(--accent2);font-size:13px}
+    .summary{color:var(--muted);line-height:1.6}
+    .links a{display:inline-block;margin-top:10px;padding:8px 10px;border-radius:8px;background:rgba(255,255,255,0.03);text-decoration:none;color:var(--accent2);font-weight:700;font-size:13px}
+    footer{margin-top:24px;text-align:center;color:var(--muted);font-size:13px;padding:18px}
+    @media (max-width:980px){
+      .hero{grid-template-columns:1fr}
+      .proj-highlight{grid-template-columns:1fr}
+      .grid{grid-template-columns:1fr}
+      .units{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="top card">
+      <div class="brand">
+        <div class="logo">AM</div>
+        <div class="title">
+          <h1>AADVIK MISHRA</h1>
+          <p>Natural Language Processing Portfolio</p>
+        </div>
+      </div>
+      <div class="meta">
+        <div class="reg">Register Number: RA2211003010723</div>
+        <div class="course">Course: Natural Language Processing</div>
+      </div>
+    </header>
+
+    <nav aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#course">Course</a>
+      <a href="#objectives">Learning Objectives</a>
+      <a href="#reflection">Reflection</a>
+      <a href="#project-major">Major Project</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#report">Project Report</a>
+    </nav>
+
+    <div class="hero">
+      <section class="card intro" id="about">
+        <h2>Welcome</h2>
+        <p>Welcome to my Natural Language Processing portfolio. This website showcases my journey through the course, from learning fundamental text processing techniques to implementing advanced transformer-based models. Explore my learning objectives, reflections, and achievements in the field of NLP.</p>
+
+        <div style="margin-top:12px">
+          <h3 id="course">Course Introduction</h3>
+          <p class="small">The course Natural Language Processing (NLP) focuses on teaching how computers can understand, process, and generate human language. It bridges concepts from computer science, linguistics, and artificial intelligence to create intelligent systems capable of reading, interpreting, and responding to human communication.</p>
+
+          <p class="small">Throughout the course, I was introduced to a wide range of language processing techniques — starting from word-level text analysis to advanced transformer-based architectures like BERT and RoBERTa. The course emphasized both theoretical understanding and hands-on implementation using real-world datasets.</p>
+
+          <p class="small">This subject developed my ability to analyze textual data and build AI models that perform machine translation, summarization, question answering, sentiment analysis, and chatbot development. By completing this course, I not only understood the linguistic structure and semantics of language but also learned how to apply machine learning and deep learning techniques to solve natural language tasks efficiently.</p>
+        </div>
+      </section>
+
+      <aside class="card sidebar">
+        <h4>Quick Info</h4>
+        <div style="margin-bottom:10px"><span class="badge">Course</span> Natural Language Processing</div>
+        <div style="margin-bottom:10px"><span class="badge">Tools</span> Python • NLTK • spaCy • Hugging Face</div>
+        <div style="margin-bottom:10px"><span class="badge">Frameworks</span> TensorFlow • PyTorch</div>
+        <div style="margin-top:12px"><a href="#project-major" style="text-decoration:none;padding:10px 12px;border-radius:8px;background:linear-gradient(90deg,var(--accent2),var(--accent1));color:#021226;font-weight:800;display:inline-block">See Major Project</a></div>
+      </aside>
+    </div>
+
+    <div class="grid">
+
+      <section id="course" class="card">
+        <h3>Course Details</h3>
+        <p class="small">This course is about understanding how natural language data is represented and processed by computers. It involves studying grammar, syntax, and semantics, and using statistical and deep learning techniques to model language.</p>
+        <p class="small">Students explore both classical NLP methods (like parsing and TF-IDF) and modern approaches (like word embeddings and transformers). The course also demonstrates how NLP powers many of today's AI applications such as voice assistants, automated translation systems, and intelligent chatbots.</p>
+
+        <h3 style="margin-top:12px">What Skills or Knowledge It Focuses On</h3>
+        <ul style="color:var(--muted);line-height:1.6">
+          <li><strong>Text Preprocessing:</strong> Tokenization, stemming, lemmatization, and feature extraction using TF-IDF.</li>
+          <li><strong>Syntactic & Semantic Analysis:</strong> Understanding grammatical structures, parsing methods, and meaning representation.</li>
+          <li><strong>Machine Learning for Language:</strong> Application of probabilistic and neural network models to text data.</li>
+          <li><strong>Deep Learning Architectures:</strong> Building and fine-tuning transformer-based models (RNN, LSTM, BERT, RoBERTa).</li>
+          <li><strong>Practical Applications:</strong> Summarization, QA, chatbots, and machine translation.</li>
+          <li><strong>Tool Proficiency:</strong> Python, NLTK, spaCy, scikit-learn, Hugging Face Transformers.</li>
+        </ul>
+      </section>
+
+      <section id="expect" class="card">
+        <h3>What You Expected to Learn</h3>
+        <p class="small">At the start of the course, I expected to gain:</p>
+        <ul style="color:var(--muted);line-height:1.6">
+          <li>A clear understanding of how language can be represented computationally.</li>
+          <li>The ability to process raw text into structured data usable by algorithms.</li>
+          <li>Knowledge of how to train machine learning and deep learning models for language tasks.</li>
+          <li>Skills to implement real-world NLP solutions that can automate text-based processes.</li>
+        </ul>
+        <p class="small">By the end of the course, these expectations were fully met and exceeded — especially with the introduction to transformer models, which are now foundational in modern AI systems.</p>
+      </section>
+
+      <section id="objectives" class="card full">
+        <h3>Learning Objectives</h3>
+        <div class="units">
+
+          <div class="unit">
+            <div class="num">01</div>
+            <h4>Unit 1 – Overview and Word Level Analysis</h4>
+            <ul>
+              <li>Understand the basics of Natural Language Processing and its applications.</li>
+              <li>Learn preprocessing methods: tokenization, stemming, lemmatization, stop word removal.</li>
+              <li>Extract and represent features using TF-IDF and n-gram models.</li>
+              <li>Perform parts of speech (POS) tagging and Named Entity Recognition (NER).</li>
+            </ul>
+          </div>
+
+          <div class="unit">
+            <div class="num">02</div>
+            <h4>Unit 2 – Syntax Analysis</h4>
+            <ul>
+              <li>Learn grammar rules and syntactic structures for English sentences.</li>
+              <li>Explore top-down, bottom-up, and CKY parsing algorithms.</li>
+              <li>Understand ambiguity in grammar and probabilistic context-free grammars (PCFGs).</li>
+              <li>Perform dependency and constituency parsing to analyze sentence structure.</li>
+            </ul>
+          </div>
+
+          <div class="unit">
+            <div class="num">03</div>
+            <h4>Unit 3 – Semantic and Discourse Analysis</h4>
+            <ul>
+              <li>Study lexical semantics and relationships between word meanings.</li>
+              <li>Understand Word Sense Disambiguation (WSD) and embedding models like Word2Vec, CBOW, Skip-gram, and GloVe.</li>
+              <li>Explore discourse-level phenomena such as text coherence and reference resolution.</li>
+              <li>Analyze how sentences connect to form meaningful discourse.</li>
+            </ul>
+          </div>
+
+          <div class="unit">
+            <div class="num">04</div>
+            <h4>Unit 4 – Language Models</h4>
+            <ul>
+              <li>Study sequential models such as Recurrent Neural Networks (RNN) and LSTMs.</li>
+              <li>Learn about the Attention Mechanism and Transformer Architecture for language modeling.</li>
+              <li>Explore self-attention, multi-head attention, and fine-tuning of transformer models like BERT and RoBERTa.</li>
+              <li>Implement text classification and text generation using these models.</li>
+            </ul>
+          </div>
+
+          <div class="unit">
+            <div class="num">05</div>
+            <h4>Unit 5 – NLP Applications</h4>
+            <ul>
+              <li>Learn the design of Chatbots (retrieval-based and generative).</li>
+              <li>Understand Information Extraction and Information Retrieval techniques.</li>
+              <li>Explore Text Summarization (extractive vs. abstractive).</li>
+              <li>Learn about Machine Translation and Question Answering systems.</li>
+              <li>Evaluate NLP models based on performance metrics and real-world efficiency.</li>
+            </ul>
+          </div>
+
+        </div>
+      </section>
+
+      <section id="reflection" class="card">
+        <h3>Reflection — My personal learning journey</h3>
+        <p class="small">Through this course, I developed strong technical and analytical skills in text data processing, linguistic analysis, and AI modeling.</p>
+
+        <h4>🎯 What New Skills Did I Gain?</h4>
+        <ul style="color:var(--muted);line-height:1.6">
+          <li>Clean and preprocess large text corpora.</li>
+          <li>Build NLP pipelines and train neural language models.</li>
+          <li>Fine-tune pre-trained models for downstream tasks such as sentiment classification and question answering.</li>
+          <li>Work with advanced frameworks like TensorFlow and PyTorch for implementing transformers.</li>
+          <li>Understand how linguistic theory influences computational design.</li>
+        </ul>
+
+        <h4>⚡ What Was Most Challenging?</h4>
+        <p class="small">The most challenging part of the course was mastering deep learning-based NLP, especially attention mechanisms and transformer architectures. Understanding how self-attention captures contextual relationships between words required in-depth study of matrix operations and model architecture.</p>
+
+        <h4>📈 How Did I Improve from Start to End?</h4>
+        <p class="small">I progressed from basic preprocessing and statistical models to designing and deploying transformer-based solutions — improving both conceptual understanding and practical implementation skills.</p>
+
+        <h4>🚀 How Can I Apply This Knowledge in the Future?</h4>
+        <p class="small">Develop chatbots, automated summarizers, QA systems, and contribute to research in LLMs and generative AI.</p>
+      </section>
+
+      <!-- MAJOR PROJECT HIGHLIGHT (FULL-WIDTH) -->
+      <section id="project-major" class="card full">
+        <div class="proj-highlight">
+          <div class="proj-left">
+            <h2 style="color:#021226">Major Project — Customer Churn Prediction Analysis</h2>
+            <p style="color:#021226;opacity:0.95">
+              A hybrid AI system combining structured behavioral data and unstructured customer complaint text to predict churn risk more accurately.
+              The approach blends an ensemble machine learning model (GradientBoosting on Telco data) with a fine-tuned DistilBERT model on complaint text, then merges their outputs via a decision engine to produce a final churn probability.
+            </p>
+
+            <div class="proj-meta">
+              <strong>Team:</strong> Nandana J Sreenivas, Ambri Kushwaha, Gaurav Gupta, Aadvik Mishra<br>
+              <strong>Supervisor:</strong> Dr. Viveka S (Department of Computing Technologies)<br>
+              <strong>Submitted:</strong> B.Tech (CSE) — SRM Institute of Science and Technology
+            </div>
+
+            <div class="proj-cta">
+              <!-- Google Drive report link inserted here -->
+              <a class="btn" href="https://drive.google.com/file/d/1Upu2piWJvj3iXUhx1Ni5is9ibaw_3Frd/view?usp=sharing" target="_blank">Open Full Project Report (Google Drive)</a>
+            </div>
+          </div>
+
+          <aside class="proj-right">
+            <div style="font-weight:800;color:#dbeafe">Project Highlights</div>
+            <div class="meta-row">
+              <div class="meta-pill">Hybrid Ensemble</div>
+              <div class="meta-pill">DistilBERT</div>
+              <div class="meta-pill">GradientBoosting</div>
+            </div>
+
+            <div style="margin-top:12px" class="summary">
+              <p><strong>Abstract (short):</strong> The system fuses quantitative churn signals (tenure, charges, contract type, usage) with sentiment and topic signals extracted from customer complaints. When models disagree, a contextual decision logic weighs recent complaint voice higher when appropriate — improving recall on at-risk customers.</p>
+
+              <p style="margin-top:10px"><strong>Key deliverables:</strong></p>
+              <ul style="margin:6px 0 0 18px;color:var(--muted);line-height:1.6">
+                <li>Trained GradientBoosting structured model (pickle artifact)</li>
+                <li>Fine-tuned DistilBERT (saved HF model/tokenizer)</li>
+                <li>Integrated Flask UI for prediction and demo</li>
+                <li>Result analysis & evaluation (F1, precision, recall)</li>
+              </ul>
+
+              <div class="links">
+                <a href="https://drive.google.com/f
